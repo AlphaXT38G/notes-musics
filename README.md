@@ -32,8 +32,15 @@ metal/       the metal show (metal.js)
 epic/        the epic finale's bard (bard.js)
   two-steps-from-hell-mix.mp3
   dragonborn.mp3
-christmas/   the Christmas turntable (christmas.js)
+christmas/   the Christmas turntable (xmusic.js) and the deck's Christmas band
   jingle-bell-rock.mp3
+  all-i-want-for-christmas-is-you.m4a
+  last-christmas.m4a
+  rockin-around-the-christmas-tree.mp3
+  snowman.m4a
+  carol-of-the-bells.mp3
+  shchedryk.mp3
+  merry-logmas.mp3
 snowman/     the snowman's fifth button (snowman.js)
   megalovania.mp3
 lofi/        the deck's Lofi band (tapes.js)
